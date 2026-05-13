@@ -1,0 +1,1 @@
+Frontend-only QA fixture for CV upload input. The application currently validates file selection in the browser and does not inspect file contents.
